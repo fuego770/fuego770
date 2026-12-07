@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <img src="./terminal-card.svg" alt="fuego770 — terminal profile card" width="720">
+  <img src="./terminal-card.svg" alt="fuego770 — terminal profile card" width="100%">
 </p>
 
 <p align="center">

@@ -24,7 +24,7 @@ RED     = "#f7768e"
 ORANGE  = "#ff9e64"
 
 # ---- DATA: edit me ----------------------------------------------------------
-NAME   = "Aniket Sharma · fuego770"
+NAME   = "fuego770"
 ABOUT  = ["SOC analyst in training · blue-team · systems",
           "Python · Rust · ESP32 · Arch Linux + niri"]
 SKILLS = [  # (label, percent, bar-color)   label is truncated/padded to 8 cols
