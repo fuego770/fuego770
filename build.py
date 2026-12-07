@@ -34,6 +34,10 @@ SKILLS = [  # (label, percent, bar-color)   label is truncated/padded to 8 cols
     ("Linux",    90, CYAN),
     ("Security", 82, RED),
 ]
+WIP = [  # (label, percent) — public writeups live in the `lab` repo; see README link
+    ("fraud-kit", 60),
+    ("crypto-fw", 90),
+]
 PINS = [  # (repo, description)
     ("soc-prep",           "SOC analyst reference dossiers"),
     ("Track",              "PC usage tracker + graphs (py)"),
@@ -75,6 +79,18 @@ for label, pct, col in SKILLS:
                   seg("█" * fill, col),
                   seg("░" * (BAR_W - fill), BORDER),
                   seg(f"  {pct:>3}%", YELLOW)])
+lines.append([])
+lines.append(prompt("wip --status"))
+WIP_BAR = 16
+wlabw = max(len(l) for l, _ in WIP)
+for label, pct in WIP:
+    assert 0 <= pct <= 100
+    fill = round(pct / 100 * WIP_BAR)
+    lines.append([seg(label.ljust(wlabw) + "  ", DIM),
+                  seg("█" * fill, MAGENTA),
+                  seg("░" * (WIP_BAR - fill), BORDER),
+                  seg(f"  {pct:>3}%   ", YELLOW),
+                  seg("writeup →", CYAN)])
 lines.append([])
 lines.append(prompt("projects --pinned"))
 namew = max(len(r) for r, _ in PINS)

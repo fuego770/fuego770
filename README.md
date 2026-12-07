@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/fuego770/lab"><b>lab — writeups & progress →</b></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/fuego770?tab=repositories">repos</a> ·
   <a href="https://github.com/fuego770/soc-prep">soc-prep</a> ·
   <a href="https://github.com/fuego770/Track">Track</a>
